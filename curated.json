@@ -1,0 +1,186 @@
+{
+  "settings": {
+    "title": "Models I’ve trained.",
+    "accent": "Things I’ve built.",
+    "intro": "รวมโมเดล AI ที่ผมเทรนเอง และโปรเจกต์ที่สร้างขึ้นจากการทดลอง",
+    "about": "BoomBigNose Lab คือพื้นที่เก็บงานทดลองด้าน AI ของผม ตั้งแต่การเทรนโมเดลภาษา ภาพ และเสียง ไปจนถึงการนำโมเดลเหล่านั้นมาสร้างเครื่องมือใช้งานจริง",
+    "logo": null,
+    "github": "https://github.com/Boom-Vitt",
+    "social": []
+  },
+  "projects": [],
+  "featured": [
+    {
+      "id": 1,
+      "slug": "thai-ocr-dots-mocr-lora",
+      "title": "Thai OCR LoRA",
+      "summary": "แปลงภาพเอกสารพิมพ์ ภาพถ่ายจากมือถือ และลายมือไทยเป็นข้อความด้วย dots.mocr",
+      "order": 1,
+      "category": "Vision",
+      "tags": [
+        "Thai",
+        "OCR",
+        "MLX",
+        "LoRA",
+        "ลายมือ"
+      ],
+      "trainingMethod": "LoRA · rank 16 · MLX",
+      "parameters": "≈ 3B (base)",
+      "baseModel": "dots-studio/dots.mocr",
+      "dataset": "mekpro/ocr_th · iapp/thai_handwriting_dataset · wikimedia/wikipedia",
+      "cover": {
+        "url": "/boombignose-lab/media/thai-ocr-dots-mocr-lora-illustration.webp",
+        "alt": "ภาพประกอบ Thai OCR LoRA",
+        "mimeType": "image/webp",
+        "filename": "thai-ocr-dots-mocr-lora-illustration.webp"
+      },
+      "details": "ฝึก LoRA เฉพาะส่วนภาษา โดยคงน้ำหนักส่วนประมวลผลภาพไว้ ใช้ตัวอย่าง 3,600 รายการบน MacBook ที่ใช้ Apple Silicon และเลือก checkpoint ขั้นที่ 3,000 จากผลชุดตรวจสอบ 60 ภาพ"
+    },
+    {
+      "id": 7,
+      "slug": "whisper-large-v3-thai-dialects-interp",
+      "title": "Whisper Thai Dialects",
+      "summary": "รุ่นวิจัยที่รวมการถอดเสียงภาษาไทยกลางและภาษาถิ่นไว้ในโมเดลเดียว",
+      "order": 7,
+      "category": "Audio",
+      "tags": [
+        "ASR",
+        "ไทยกลาง",
+        "ภาษาถิ่น",
+        "Interpolation"
+      ],
+      "trainingMethod": "Dialect fine-tuning + weight interpolation",
+      "parameters": null,
+      "baseModel": "whisper-large-v3-thai-merge",
+      "dataset": null,
+      "cover": {
+        "url": "/boombignose-lab/media/whisper-large-v3-thai-dialects-interp-illustration.webp",
+        "alt": "ภาพประกอบ Whisper Thai Dialects",
+        "mimeType": "image/webp",
+        "filename": "whisper-large-v3-thai-dialects-interp-illustration.webp"
+      },
+      "details": "นำโมเดลที่ฝึกเพิ่มด้วยเสียงภาษาถิ่นมาผสมน้ำหนักกับโมเดลตั้งต้น เพื่อศึกษาการถอดเสียงหลายสำเนียงในรุ่นเดียว"
+    },
+    {
+      "id": 6,
+      "slug": "whisper-large-v3-thai-g2b",
+      "title": "Whisper Thai G2B",
+      "summary": "ถอดเสียงไทยกลางจากโมเดลที่ฝึกด้วยเสียงอ่านและเสียงพูด โดยใช้ Typhoon ช่วยสร้างคำถอดเสียงให้ GigaSpeech2",
+      "order": 6,
+      "category": "Audio",
+      "tags": [
+        "ASR",
+        "ไทยกลาง",
+        "GigaSpeech2"
+      ],
+      "trainingMethod": "Fine-tuning",
+      "parameters": null,
+      "baseModel": "whisper-large-v3-thai-merge",
+      "dataset": "Common Voice 17 + GigaSpeech2",
+      "cover": {
+        "url": "/boombignose-lab/media/whisper-large-v3-thai-g2b-illustration.webp",
+        "alt": "ภาพประกอบ Whisper Thai G2B",
+        "mimeType": "image/webp",
+        "filename": "whisper-large-v3-thai-g2b-illustration.webp"
+      },
+      "details": "เริ่มจาก Whisper รุ่นผสมน้ำหนักของแล็บ แล้วนำมาฝึกต่อด้วย Common Voice 17 + GigaSpeech2"
+    },
+    {
+      "id": 5,
+      "slug": "w2v-bert-thai-pattani-ctc",
+      "title": "w2v-BERT Pattani",
+      "summary": "ถอดเสียงภาษามลายูปัตตานีเป็นข้อความที่เขียนด้วยอักษรไทย",
+      "order": 5,
+      "category": "Audio",
+      "tags": [
+        "ASR",
+        "มลายูปัตตานี",
+        "CTC"
+      ],
+      "trainingMethod": "Character CTC",
+      "parameters": null,
+      "baseModel": "facebook/w2v-bert-2.0",
+      "dataset": "SLSCU Thai Dialect Corpus",
+      "cover": {
+        "url": "/boombignose-lab/media/w2v-bert-thai-pattani-ctc-illustration.webp",
+        "alt": "ภาพประกอบ w2v-BERT Pattani",
+        "mimeType": "image/webp",
+        "filename": "w2v-bert-thai-pattani-ctc-illustration.webp"
+      },
+      "details": "ใช้โมเดลเสียง w2v-BERT 2.0 เรียนรู้การจับคู่เสียงกับตัวอักษรผ่าน CTC"
+    },
+    {
+      "id": 4,
+      "slug": "w2v-bert-thai-khummuang-ctc",
+      "title": "w2v-BERT Kham Mueang",
+      "summary": "ถอดเสียงคำเมืองหรือภาษาไทยถิ่นเหนือเป็นข้อความทีละตัวอักษร",
+      "order": 4,
+      "category": "Audio",
+      "tags": [
+        "ASR",
+        "คำเมือง",
+        "ภาษาเหนือ",
+        "CTC"
+      ],
+      "trainingMethod": "Character CTC",
+      "parameters": null,
+      "baseModel": "facebook/w2v-bert-2.0",
+      "dataset": "SLSCU Thai Dialect Corpus",
+      "cover": {
+        "url": "/boombignose-lab/media/w2v-bert-thai-khummuang-ctc-illustration.webp",
+        "alt": "ภาพประกอบ w2v-BERT Kham Mueang",
+        "mimeType": "image/webp",
+        "filename": "w2v-bert-thai-khummuang-ctc-illustration.webp"
+      },
+      "details": "ใช้โมเดลเสียง w2v-BERT 2.0 เรียนรู้การจับคู่เสียงกับตัวอักษรผ่าน CTC"
+    },
+    {
+      "id": 3,
+      "slug": "whisper-large-v3-thai-cv",
+      "title": "Whisper Thai CV",
+      "summary": "ถอดเสียงอ่านภาษาไทยกลาง โดยใช้ข้อมูลเสียงอ่านจาก Common Voice 17",
+      "order": 3,
+      "category": "Audio",
+      "tags": [
+        "ASR",
+        "ไทยกลาง",
+        "Common Voice"
+      ],
+      "trainingMethod": "Fine-tuning",
+      "parameters": null,
+      "baseModel": "whisper-large-v3-thai-merge",
+      "dataset": "Common Voice 17",
+      "cover": {
+        "url": "/boombignose-lab/media/whisper-large-v3-thai-cv-illustration.webp",
+        "alt": "ภาพประกอบ Whisper Thai CV",
+        "mimeType": "image/webp",
+        "filename": "whisper-large-v3-thai-cv-illustration.webp"
+      },
+      "details": "เริ่มจาก Whisper รุ่นผสมน้ำหนักของแล็บ แล้วนำมาฝึกต่อด้วย Common Voice 17"
+    },
+    {
+      "id": 2,
+      "slug": "whisper-large-v3-thai-korat",
+      "title": "Whisper Korat",
+      "summary": "ถอดเสียงภาษาโคราชเป็นข้อความ โดยฝึกต่อจาก Typhoon Whisper",
+      "order": 2,
+      "category": "Audio",
+      "tags": [
+        "ASR",
+        "โคราช",
+        "Korat"
+      ],
+      "trainingMethod": "Fine-tuning",
+      "parameters": null,
+      "baseModel": "typhoon-whisper-large-v3",
+      "dataset": "SLSCU Thai Dialect Corpus",
+      "cover": {
+        "url": "/boombignose-lab/media/whisper-large-v3-thai-korat-illustration.webp",
+        "alt": "ภาพประกอบ Whisper Korat",
+        "mimeType": "image/webp",
+        "filename": "whisper-large-v3-thai-korat-illustration.webp"
+      },
+      "details": "เริ่มจากโมเดล Typhoon Whisper แล้วฝึกต่อด้วยเสียงภาษาโคราชจากคลังเสียงภาษาถิ่น SLSCU"
+    }
+  ]
+}

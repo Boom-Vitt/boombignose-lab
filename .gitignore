@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+src/feed.json
+public/sync.json
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.env*
