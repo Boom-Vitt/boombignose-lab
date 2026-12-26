@@ -1,6 +1,8 @@
 # BoomBigNose Lab
 
-[ดูพอร์ต](https://boom-vitt.github.io/boombignose-lab/) · [Hugging Face](https://huggingface.co/BoomBigNoseLab) · [ประวัติการซิงก์](https://github.com/Boom-Vitt/boombignose-lab/actions/workflows/pages.yml)
+[ดูพอร์ต](https://boombignose.org/lab/) · [Hugging Face](https://huggingface.co/BoomBigNoseLab) · [ประวัติการซิงก์](https://github.com/Boom-Vitt/boombignose-lab/actions/workflows/pages.yml)
+
+**Lab ย้ายไปที่ [boombignose.org/lab](https://boombignose.org/lab/) แล้ว** ซอร์สที่ใช้งานอยู่ใน `lab-src/` ของ repo `boombignose.org` ส่วน repo นี้เหลือไว้พาลิงก์เดิมไปหน้าเดียวกันที่ใหม่ (`scripts/redirect.mjs` แปลงทุกหน้าหลัง build)
 
 GitHub Actions ตรวจข้อมูลสาธารณะของ BoomBigNoseLab ทุกชั่วโมงที่นาที 17 รวมถึงเมื่อ push เข้า main หรือสั่ง Run workflow ระบบอ่านรายชื่อโมเดล ข้อมูลการดาวน์โหลดและการกดถูกใจ ตารางงานเสียงของแล็บ และผลประเมินจาก README ของ Thai OCR LoRA ที่ revision เดียวกับ API
 
